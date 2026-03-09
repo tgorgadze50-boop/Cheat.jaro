@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.testcheat.mixin",
+  "compatibilityLevel": "JAVA_8",
+  "mixins": [],
+  "client": [
+    "MovementMixin",
+    "KillAuraMixin",
+    "ReachMixin",
+    "FastPlaceMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

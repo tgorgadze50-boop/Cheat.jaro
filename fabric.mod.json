@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "testcheat",
+  "version": "1.0.0",
+  "name": "TestCheat - AntiCheat Tester",
+  "description": "Simple cheat mod to test anti-cheat plugins on your server",
+  "authors": ["YourName"],
+  "environment": "client",
+  "entrypoints": {
+    "main": ["com.testcheat.TestCheat"]
+  },
+  "mixins": ["testcheat.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.11.0",
+    "fabric": "*",
+    "minecraft": "1.16.5"
+  }
+}
